@@ -1,0 +1,20 @@
+{
+ "version": "0.2.1",
+ "date": "2026-12-21",
+ "mandatory": false,
+ "notes": [
+  "Actualizaciones automáticas: el juego avisa de versiones nuevas y se actualiza solo",
+  "Configuración en vivo: precios, recompensas, misiones y eventos cambian sin descargar nada"
+ ],
+ "patch": {
+  "engine": "3.5.3",
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.2.1/OpenWorldRPG.pck",
+  "sha256": "b11e0dc4a533f0e3ac01ecf2a1a5b6706d8a23d22066cf5fcdc15ff467b722e7",
+  "size": 9305792
+ },
+ "full": {
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.2.1/OpenWorldRPG_v0.2.1_win64.zip",
+  "sha256": "1245526d7de7eb539348b8cf61aac515fc808050c7cc1da6d7b25841693d9220",
+  "size": 20004615
+ }
+}
