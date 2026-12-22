@@ -1,27 +1,20 @@
 {
- "version": "0.3.0",
+ "version": "0.3.1",
  "date": "2026-12-22",
- "mandatory": true,
+ "mandatory": false,
  "notes": [
-  "Progresión por misiones: cada misión es de tu rango, bandidos hasta A+",
-  "Misión automática opcional [M] (siempre en otra zona) y cancelar misión [X]",
-  "Bandidos con espada desde el rango C",
-  "Concentración rediseñada con campo visual y etiquetas de rango nuevas",
-  "Espadas e insignias de rango rediseñadas",
-  "Estadísticas: oro total, % para el próximo rango e ícono de Ráfaga nuevo",
-  "Multijugador: ranking global de Poder frente al vendedor y chat [Enter]",
-  "Tarjeta de controles más ordenada",
-  "Mejor rendimiento en la concentración"
+  "Ranking: el tablón está ahora enfrente del puesto del vendedor de espadas, al otro lado del camino.",
+  "TAB: barra de avance del rango rediseñada con el % centrado; el texto ya no se corta."
  ],
  "patch": {
   "engine": "3.5.3",
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.0/OpenWorldRPG.pck",
-  "sha256": "8ab24acca7dd822774e03dce5fc7dd8a6f20fd4d35d9f84ac3c901f562e5995b",
-  "size": 9398736
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.1/OpenWorldRPG.pck",
+  "sha256": "f6212fcf48c30657692119b302f5c3b2c5330a5b1fbbf0847c68f9bd4c589489",
+  "size": 9400192
  },
  "full": {
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.0/OpenWorldRPG_v0.3.0_win64.zip",
-  "sha256": "bb9844d932b96c56c391b3c4bdc36118c8ce6271d51c3c784110e144be3a4ad5",
-  "size": 20039854
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.1/OpenWorldRPG_v0.3.1_win64.zip",
+  "sha256": "e4153552b693565b8ded2b369569560d16ddc549d0a4942224ab37dd9fffaa6e",
+  "size": 20040520
  }
 }
