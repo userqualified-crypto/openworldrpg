@@ -1,20 +1,27 @@
 {
- "version": "0.3.1",
- "date": "2026-12-22",
- "mandatory": false,
+ "version": "0.4.0",
+ "date": "2026-12-24",
+ "mandatory": true,
  "notes": [
-  "Ranking: el tablón está ahora enfrente del puesto del vendedor de espadas, al otro lado del camino.",
-  "TAB: barra de avance del rango rediseñada con el % centrado; el texto ya no se corta."
+  "Combate rehecho: puñetazos, reacciones y serie de tres tajos con espada; los pies ya no patinan ni flotan.",
+  "Bloqueo con clic derecho: un escudo muestra cuánto aguanta tu guardia, y estalla si te la rompen.",
+  "Voluntad del Rey: apréndela desde el rango C- con su maestro y súbela por 6 niveles.",
+  "Choque de ráfagas, brazos rotos y heridas visibles, contra jugadores y contra bandidos.",
+  "Pelea entre jugadores en línea, chat, contador de daño y tablón de clasificación nuevo; con la O ocultas tu rango.",
+  "Una segunda aldea, aldeanos nuevos y bandidos, espadas y tienda rediseñados.",
+  "Espadas más baratas: madera 399 y piedra 3.999 de oro.",
+  "Menú, avisos, emblemas de rango y pantalla de muerte nuevos.",
+  "Actualización obligatoria: para jugar en línea, todos deben tener la 0.4.0."
  ],
  "patch": {
   "engine": "3.5.3",
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.1/OpenWorldRPG.pck",
-  "sha256": "f6212fcf48c30657692119b302f5c3b2c5330a5b1fbbf0847c68f9bd4c589489",
-  "size": 9400192
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.4.0/OpenWorldRPG.pck",
+  "sha256": "4b424a49d4f1d1a3a9d70ae0b84a4cdbe7b9b885e4c03ba34e5e476edc9878e5",
+  "size": 32196496
  },
  "full": {
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.3.1/OpenWorldRPG_v0.3.1_win64.zip",
-  "sha256": "e4153552b693565b8ded2b369569560d16ddc549d0a4942224ab37dd9fffaa6e",
-  "size": 20040520
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.4.0/OpenWorldRPG_v0.4.0_win64.zip",
+  "sha256": "92fee701be91340774e6a48aa6b631220471b2e647af5a1a4fefdf5cd1e7c925",
+  "size": 35985128
  }
 }
