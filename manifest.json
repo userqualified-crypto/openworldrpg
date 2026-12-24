@@ -1,27 +1,24 @@
 {
- "version": "0.4.0",
+ "version": "0.5.0",
  "date": "2026-12-24",
  "mandatory": true,
  "notes": [
-  "Combate rehecho: puñetazos, reacciones y serie de tres tajos con espada; los pies ya no patinan ni flotan.",
-  "Bloqueo con clic derecho: un escudo muestra cuánto aguanta tu guardia, y estalla si te la rompen.",
-  "Voluntad del Rey: apréndela desde el rango C- con su maestro y súbela por 6 niveles.",
-  "Choque de ráfagas, brazos rotos y heridas visibles, contra jugadores y contra bandidos.",
-  "Pelea entre jugadores en línea, chat, contador de daño y tablón de clasificación nuevo; con la O ocultas tu rango.",
-  "Una segunda aldea, aldeanos nuevos y bandidos, espadas y tienda rediseñados.",
-  "Espadas más baratas: madera 399 y piedra 3.999 de oro.",
-  "Menú, avisos, emblemas de rango y pantalla de muerte nuevos.",
-  "Actualización obligatoria: para jugar en línea, todos deben tener la 0.4.0."
+  "Asalto: nueva habilidad de pu�os. Mant�n R y suelta una avalancha de golpes hacia donde mira la c�mara. Tres rangos (C, B y A) con un maestro nuevo en la primera aldea.",
+  "El maestro de la Voluntad del Rey se ha mudado a la segunda aldea.",
+  "Ventanas y estad�sticas de los maestros rehechas: cada rango tiene su insignia y su t�tulo.",
+  "Entrenamiento nuevo: flexiones, abdominales y sentadillas m�s realistas.",
+  "En l�nea: corregidos el jugador que se ve�a quieto mientras se mov�a y el chat que no aparec�a.",
+  "Actualizaci�n obligatoria: para jugar en l�nea, todos deben tener la 0.5.0."
  ],
  "patch": {
   "engine": "3.5.3",
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.4.0/OpenWorldRPG.pck",
-  "sha256": "4b424a49d4f1d1a3a9d70ae0b84a4cdbe7b9b885e4c03ba34e5e476edc9878e5",
-  "size": 32196496
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.5.0/OpenWorldRPG.pck",
+  "sha256": "87e4e01a1cb9cee0c9f11ef73de56162f83ca8794380e0607bd279ef8dc5c63d",
+  "size": 34274752
  },
  "full": {
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.4.0/OpenWorldRPG_v0.4.0_win64.zip",
-  "sha256": "92fee701be91340774e6a48aa6b631220471b2e647af5a1a4fefdf5cd1e7c925",
-  "size": 35985128
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.5.0/OpenWorldRPG_v0.5.0_win64.zip",
+  "sha256": "b158d4ef55c2d1b3ce1f9d6db90622df92f98c1b2906a9d8373c2b9a07d65e19",
+  "size": 36873323
  }
 }
