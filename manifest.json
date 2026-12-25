@@ -1,24 +1,27 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "date": "2026-12-24",
  "mandatory": true,
  "notes": [
-  "Asalto: nueva habilidad de puños. Mantén R y suelta una avalancha de golpes hacia donde mira la cámara. Tres rangos (C, B y A) con un maestro nuevo en la primera aldea.",
-  "El maestro de la Voluntad del Rey se ha mudado a la segunda aldea.",
-  "Ventanas y estadísticas de los maestros rehechas: cada rango tiene su insignia y su título.",
-  "Entrenamiento nuevo: flexiones, abdominales y sentadillas más realistas.",
-  "En línea: corregidos el jugador que se veía quieto mientras se movía y el chat que no aparecía.",
-  "Actualización obligatoria: para jugar en línea, todos deben tener la 0.5.0."
+  "Jefe mundial en l\u00ednea: despierta cada 45 minutos. Pelea junto a los dem\u00e1s; los tres que m\u00e1s da\u00f1o hagan tiran por un objeto m\u00edtico.",
+  "Cuentas en l\u00ednea: usuario, contrase\u00f1a y tres preguntas secretas para recuperarla. Reg\u00edstrate desde tu PC de siempre y con tu nombre de siempre para conservar tu progreso.",
+  "Inventario con la tecla I, y dos objetos m\u00edticos: la capa Vac\u00edo Eterno y la espada Demonio Sanguinario.",
+  "Voluntad del Rey con aura, viento y gesto nuevos.",
+  "Asalto sin envainar: tu personaje se pone la espada en la boca y luego la vuelve a coger.",
+  "Bandidos con espada: lanzan su r\u00e1faga cada 2,5 segundos.",
+  "Espada baja al correr, y aspecto nuevo del vendedor de espadas y de los maestros.",
+  "Espadas con nombres nuevos y menos da\u00f1o, y recuperaci\u00f3n de vida y resistencia reajustada.",
+  "Actualizaci\u00f3n obligatoria: para jugar en l\u00ednea, todos deben tener la 0.6.0."
  ],
  "patch": {
   "engine": "3.5.3",
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.5.0/OpenWorldRPG.pck",
-  "sha256": "87e4e01a1cb9cee0c9f11ef73de56162f83ca8794380e0607bd279ef8dc5c63d",
-  "size": 34274752
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.6.0/OpenWorldRPG.pck",
+  "sha256": "ccfb3015f1f8e27ef1dd60455f34ecd1fd98c03af4b5d14a315b169d1cf01e26",
+  "size": 56659136
  },
  "full": {
-  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.5.0/OpenWorldRPG_v0.5.0_win64.zip",
-  "sha256": "b158d4ef55c2d1b3ce1f9d6db90622df92f98c1b2906a9d8373c2b9a07d65e19",
-  "size": 36873323
+  "url": "https://github.com/userqualified-crypto/openworldrpg/releases/download/v0.6.0/OpenWorldRPG_v0.6.0_win64.zip",
+  "sha256": "c34f7be9255442f5252069dbea0c319a56532417e200b5928b601d969eafdbad",
+  "size": 46928029
  }
 }
